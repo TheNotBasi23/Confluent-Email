@@ -15,7 +15,7 @@ def webhook():
     name, domain = email.split("@")
 
     if domain == "confluent.io":
-        discordData = {"content": "You have recieved an email from Confluent!!!! @everyone"}
+        discordData = {"content": f"You have recieved an email from Confluent ({name}) !!!! @everyone "}
         requests.post(webhookURL,json = discordData)
 
 
